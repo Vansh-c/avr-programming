@@ -1,0 +1,20 @@
+----------------------------- first time setup run this in root folder once ---------------------------- 
+cmake -B build -G "MinGW Makefiles" -DCMAKE_SYSTEM_NAME=Generic -DCMAKE_C_COMPILER=avr-gcc -DCMAKE_CXX_COMPILER=avr-g++
+
+
+----------------------- to point cmake to given path I waant to run ------------------ 
+cmake -B build -DSOURCE_FILE="path/to/your/otherFile.cpp"
+
+------------------ build .elf .hex files --------------------------- 
+cmake --build build
+
+
+-------------------- flast to on arduino ---------------------- 
+cmake --build build --target flash
+
+
+----------------swtich to other folder or foile later------------------- 
+cmake -B build -DSOURCE_FILE="ch5_serialIO/serialOrgan2/serialOrgan.cpp"
+cmake --build build
+
+

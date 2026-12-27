@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "AVR",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:/Users/Vansh Joshi/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/avr/include"
+      ],
+      "defines": [
+        "__AVR_ATmega328P__",
+        "F_CPU=16000000UL"
+      ],
+      "compilerPath": "C:/Users/Vansh Joshi/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/avr-gcc.exe",
+      "cStandard": "c11",
+      "intelliSenseMode": "gcc-x86"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,9 @@
+build/
+**/build/
+*.elf
+*.hex
+*.bin
+*.o
+*.obj
+.pio/
+.vscode/.browse.VC.db*
